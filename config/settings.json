@@ -1,0 +1,44 @@
+{
+    "paths": {
+        "input_dir": "tests/images",
+        "output_dir": "results"
+    },
+    "geometric_correction": {
+        "enabled": true
+    },
+    "blocks_detection": {
+        "enabled": true,
+        "strategy": "STAT"
+    },
+    "blocks_ordering": {
+        "enabled": true,
+        "startegy": "ML"
+    },
+    "lines_detection": {
+        "enabled": true
+    },
+    "ocr": {
+        "enabled": false,
+        "ocr":"pytesseract",
+        "gpu": false,
+        "lang": "fra",
+        "psm": 7,
+        "oem": 1,
+        "min_confidence": 40
+    },
+    "nlp": {
+        "enabled": false,
+        "model_path": "models/camembert-base",
+        "similarity_threshold": 0.1,
+        "top_k": 100
+    },
+    "audio_generation": {
+        "enabled": false
+    },
+    "ordering": {
+        "use_cluster": true,
+        "algo_cluster": "statistic",
+        "algo_ordering": "heatmap",       
+        "oro_decoder": "count"       
+    }
+}
